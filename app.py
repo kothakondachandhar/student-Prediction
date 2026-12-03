@@ -123,11 +123,7 @@ if st.button("Predict Student Result", use_container_width=True):
 
     st.table(result_data)
 
-    st.caption(
-        "Prediction is based on a Logistic Regression "
-        "model trained using synthetic student data. "
-        "It is intended for educational demonstration."
-    )
+ 
 
 # --------------------------------
 # END
