@@ -17,7 +17,7 @@ st.set_page_config(
 # STEP 2: Application Title
 # --------------------------------
 
-st.title("KITS - Student Pass / Fail Prediction")
+st.title("KITSW - Student Pass / Fail Prediction")
 
 st.write(
     "Predict student examination results "
