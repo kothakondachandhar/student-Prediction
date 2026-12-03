@@ -38,7 +38,6 @@ def load_model():
 
 try:
     model = load_model()
-    st.success("Machine Learning Model Loaded Successfully!")
 
 except Exception as e:
     st.error(f"Unable to load model: {e}")
