@@ -10,7 +10,7 @@ import pickle
 st.set_page_config(
     page_title="Student Pass Fail Prediction",
     page_icon="🎓",
-    layout="centered"
+    layout="wide"
 )
 
 # --------------------------------
